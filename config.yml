@@ -135,8 +135,6 @@ params:
       url: "https://www.linkedin.com/in/grantbirkinbine/"
     - name: twitter
       url: "https://twitter.com/grantbirki"
-    - name: instagram
-      url: "https://instagram.com/grantbirki"
 
   editPost:
     URL: "https://github.com/GrantBirki/blog/tree/main/content"
